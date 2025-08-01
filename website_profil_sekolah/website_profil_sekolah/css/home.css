@@ -1,0 +1,139 @@
+.card {
+  background: #fff;
+  padding: 20px;
+  margin: 30px auto;
+  width: 90%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Judul utama */
+.card h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #007bff;
+}
+
+/* Sub judul */
+.card h2 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #007bff;
+  text-align: left;
+}
+
+.card h3 {
+  color: #0056b3;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+/* Paragraf dan list */
+.card p {
+  margin-bottom: 20px;
+}
+
+.card ul, .card ol {
+  padding-left: 20px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.card li {
+  margin-bottom: 6px;
+}
+
+/* Container 2 kolom */
+/* Container Flex */
+.container-beranda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Konten kiri */
+.left-content {
+  flex: 1 1 65%;
+  min-width: 300px;
+}
+
+/* Judul Sambutan & Nama Kepsek Tengah */
+.side-info h2,
+.side-info h3,
+.side-info small {
+  text-align: center;
+  display: block;
+  margin: 10px 0;
+}
+
+/* Kutipan Kepsek */
+.side-info .kutipan {
+  text-align: center;
+  font-style: italic;
+  font-size: 14px;
+  margin: 15px 0;
+  color: #333;
+}
+
+/* Tombol Selengkapnya */
+.side-info .btn {
+  display: inline-block;
+  text-align: center;
+  padding: 8px 14px;
+  margin: 10px auto 0;
+  text-decoration: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.side-info .btn:hover {
+  background-color: #0056b3;
+}
+
+
+.foto-kepsek {
+  width: 100%;
+  max-width: 250px; /* ✅ Batasi lebarnya */
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  object-fit: cover;
+  display: block;
+  margin-left: auto;
+  margin-right: auto; /* ✅ Biar tetap center */
+}
+
+
+.kutipan {
+  font-style: italic;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.center-text h2 {
+  text-align: center !important;
+}
+
+.btn-selengkapnya {
+  display: inline-block;
+  margin: 20px auto 0;
+  text-align: center;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.btn-selengkapnya:hover {
+  background-color: #0056b3;
+}
